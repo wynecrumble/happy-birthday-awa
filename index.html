@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Awa's Birthday Universe</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;font-family:Arial,sans-serif;color:#673f60;background:linear-gradient(135deg,#ffd3e5,#fdf0d6,#d9c5ff,#ffc9df);background-size:300% 300%;animation:bg 14s ease infinite;overflow-x:hidden}
+@keyframes bg{50%{background-position:100% 100%}}
+main{position:relative;z-index:2;width:min(92%,480px);margin:65px auto 30px;text-align:center;padding:28px 18px;background:#ffffffc9;border:2px solid #fff;border-radius:30px;box-shadow:0 12px 45px #8c50773b}
+[hidden]{display:none!important}section:not([hidden]){animation:appear .65s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+h1{font: bold clamp(34px,9vw,52px) Georgia,serif;color:#a93f79;text-shadow:0 2px 15px #ffb7dc;margin:14px 0}p{line-height:1.65}.small{font-size:12px;letter-spacing:3px;text-transform:uppercase}
+button{cursor:pointer;border:0;border-radius:30px;padding:13px 20px;background:linear-gradient(120deg,#b94e89,#8655bd);color:white;font-size:16px;box-shadow:0 5px 16px #a064a655}button:active{transform:scale(.96)}
+#music{position:fixed;right:12px;top:12px;z-index:20;font-size:13px;padding:10px 14px}
+.big{font-size:90px;background:none;box-shadow:none;animation:float 2s ease-in-out infinite;padding:8px}
+@keyframes float{50%{transform:translateY(-12px) rotate(4deg)}}
+#sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:1}.star{position:absolute;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{from{opacity:.2;transform:scale(.6)}to{opacity:1;transform:scale(1.2)}}
+.balloon{position:absolute;bottom:-80px;animation:rise 10s linear infinite}
+@keyframes rise{to{transform:translateY(-125vh) rotate(20deg)}}
+.particle{position:fixed;z-index:10;pointer-events:none}
+.cake{position:relative;width:180px;height:160px;margin:20px auto}.tier{position:absolute;background:linear-gradient(#ffb9d7,#e87eae);border-top:12px solid #fff1f5;border-radius:12px 12px 8px 8px}
+.t1{bottom:8px;width:180px;height:60px}.t2{bottom:68px;left:25px;width:130px;height:48px}
+.candle{position:absolute;bottom:116px;width:12px;height:28px;border-radius:3px;background:repeating-linear-gradient(45deg,#fff 0 5px,#aa80ee 5px 10px)}
+.flame{position:absolute;top:-20px;width:12px;height:19px;border-radius:70% 30% 60% 40%;background:#ffb52f;box-shadow:0 0 15px #ffb52f;animation:twinkle .4s infinite alternate}
+.photo{position:relative;background:#fffdf4;padding:10px 10px 25px;box-shadow:0 5px 15px #774c7055;border:1px solid #eee1d2;margin:22px auto 18px;width:min(88%,320px);transform:rotate(-2deg)}
+.photo:before{content:"";position:absolute;top:-9px;left:35%;width:30%;height:22px;background:#edb9c9bb;transform:rotate(-5deg);z-index:1}
+.photo img{width:100%;height:auto;display:block;max-height:46vh;object-fit:contain;background:#f6e8ed}
+.photo figcaption{font:italic 15px Georgia,serif;margin-top:10px}
+#letterText{text-align:left;line-height:1.8;white-space:pre-line}
+.storycard{background:#fff8ed;border:1px solid #eed8e2;border-radius:16px;padding:5px 15px;margin:12px 0;box-shadow:0 3px 9px #a46d8c22}.storycard p:first-child{font-weight:bold;color:#a93f79}.nav{display:flex;align-items:center;justify-content:center;gap:10px}.nav button{padding:9px 15px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* Kawaii scrapbook edition */
+body{background-image:radial-gradient(#ffffffb0 1.5px,transparent 2px),linear-gradient(135deg,#ffe1ed,#fff4df,#e6d7ff,#ffd8e7);background-size:22px 22px,300% 300%}
+main{margin-top:clamp(85px,13vh,125px);background:#fffaf2ed;border:3px solid white;outline:2px dashed #e7a8c5;outline-offset:-10px;padding:35px 23px 30px;box-shadow:0 12px 0 #d99fbd55,0 20px 40px #9d63843b}
+h1{font-family:Georgia,serif;color:#ad467e;line-height:1.12}
+.bunting{position:fixed;top:0;left:0;width:100%;height:65px;z-index:1;pointer-events:none}
+.mascot{width:104px;height:86px;display:block;margin:0 auto 8px;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(3deg)}}
+.kawaii{position:absolute;pointer-events:none;font-size:23px;animation:float 3s ease-in-out infinite;opacity:.85}
+.ribbon{display:inline-block;background:#f8d2e4;color:#974a72;border-radius:20px;padding:7px 14px;letter-spacing:1px}
+button:not(.big){border:2px solid #fff;box-shadow:0 4px 0 #b36c94,0 8px 14px #a064a633}
+.photo{border-radius:5px;box-shadow:0 8px 18px #774c7040}
+.storycard{border:2px dashed #efc3d6;background:#fff3f7}
+#music{top:12px;right:10px}
+#letterText{background:#fff7e9;border:2px dashed #e8b8ca;border-radius:15px;padding:16px}
+@media(max-width:360px){main{padding:28px 16px}}
+</style></head><body>
+<svg class="bunting" viewBox="0 0 400 65" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 4 Q200 65 405 4" fill="none" stroke="#b8799a" stroke-width="2"/><path d="M0 10.1 l30 3 -14 23 Z" fill="#f4a9c8"/><path d="M34 18.2 l30 3 -14 23 Z" fill="#c5b1f2"/><path d="M68 24.6 l30 3 -14 23 Z" fill="#ffd48b"/><path d="M102 29.3 l30 3 -14 23 Z" fill="#a8ded4"/><path d="M136 32.4 l30 3 -14 23 Z" fill="#f4a9c8"/><path d="M170 33.9 l30 3 -14 23 Z" fill="#c5b1f2"/><path d="M204 33.7 l30 3 -14 23 Z" fill="#ffd48b"/><path d="M238 31.8 l30 3 -14 23 Z" fill="#a8ded4"/><path d="M272 28.3 l30 3 -14 23 Z" fill="#f4a9c8"/><path d="M306 23.2 l30 3 -14 23 Z" fill="#c5b1f2"/><path d="M340 16.4 l30 3 -14 23 Z" fill="#ffd48b"/><path d="M374 8.0 l30 3 -14 23 Z" fill="#a8ded4"/></svg><div id="sky" aria-hidden="true"></div>
+<button id="music" onclick="toggleMusic()">♫ Music</button>
+<audio id="song" src="music.mp3" loop preload="none"></audio>
+<main>
+<section id="opening"><svg class="mascot" viewBox="0 0 110 90" aria-label="Beruang kecil memakai pita" role="img"><g stroke="#986e64" stroke-width="2.5"><circle cx="25" cy="25" r="14" fill="#eac39f"/><circle cx="85" cy="25" r="14" fill="#eac39f"/><circle cx="25" cy="25" r="7" fill="#f5b5c2" stroke="none"/><circle cx="85" cy="25" r="7" fill="#f5b5c2" stroke="none"/><ellipse cx="55" cy="48" rx="40" ry="32" fill="#f5d7b6"/><ellipse cx="55" cy="59" rx="16" ry="11" fill="#fff0d9" stroke="none"/></g><g fill="#674b50"><ellipse cx="40" cy="45" rx="3.5" ry="5"/><ellipse cx="70" cy="45" rx="3.5" ry="5"/><ellipse cx="55" cy="55" rx="4" ry="3"/></g><path d="M55 58 q-5 8 -10 1 M55 58 q5 8 10 1" fill="none" stroke="#674b50" stroke-width="2"/><g fill="#f2a4b8"><ellipse cx="30" cy="55" rx="7" ry="4"/><ellipse cx="80" cy="55" rx="7" ry="4"/></g><path d="M55 16 Q32 -1 35 18 Q38 27 55 19 Q76 29 76 12 Q72 1 55 16" fill="#ec8fb7" stroke="#b85f89" stroke-width="2"/><circle cx="55" cy="17" r="5" fill="#d975a0"/></svg><p class="small ribbon">28 December • Special Day</p><button class="big" onclick="start()">✨</button><h1>Awa's Birthday Universe</h1><p>A little surprise made just for you.</p><button onclick="start()">Start the Surprise →</button></section>
+<section id="gift" hidden><p class="small ribbon">Mystery Gift</p><h1>For Awa</h1><button class="big" onclick="openGift()">🎁</button><p>Tap the gift to open it!</p></section>
+<section id="wish" hidden><p class="small">Birthday Wish</p><h1>Make a Wish!</h1>
+<div class="cake"><div class="tier t1"></div><div class="tier t2"></div>
+<div class="candle" style="left:60px"><i class="flame"></i></div><div class="candle" style="left:84px"><i class="flame"></i></div><div class="candle" style="left:108px"><i class="flame"></i></div></div>
+<p>Buat satu harapan, lalu tiup lilinnya!</p><button onclick="celebrate()">🕯️ Tiup Lilin</button></section>
+<section id="party" hidden><p class="small">28 December</p><h1>Happy Birthday, Awa!</h1><p style="font-size:48px">🎉 🎈 🎂</p><button onclick="go('story')">📖 Awal Cerita</button></section>
+<section id="story" hidden><p class="small">Chapter 01 • Our Story</p><h1>How It All Started</h1>
+<div class="storycard"><p>✦ Awal kenal</p><p>Gw nggak sengaja masuk grup, dan dari situ kita mulai kenalan.</p></div>
+<div class="storycard"><p>✦ Pelan-pelan</p><p>Dari ngobrol biasa, sampai akhirnya tahu nama, umur, dan rumah masing-masing.</p></div>
+<div class="storycard"><p>✦ Pernah asing</p><p>Kita juga pernah sampai jadi asing. Sekarang, pas bisa ngobrol lagi, gw seneng.</p></div>
+<p>“4 bulan kenal bukan 4 hari San...” 😭</p><button onclick="go('gallery')">📸 Lanjut ke Galeri →</button></section>
+<section id="gallery" hidden><p class="small">Birthday Scrapbook</p><h1>For Awa</h1>
+<figure class="photo" id="frame"><img id="pic" src="foto/awa-1.jpg" alt="Foto Awa"><figcaption id="caption">Awa • 28 December</figcaption></figure>
+<div class="nav"><button onclick="slide(-1)">←</button><span id="count">1 / 7</span><button onclick="slide(1)">→</button></div>
+<p><button onclick="openLetter()">💌 Buka Surat</button></p></section>
+<section id="letter" hidden><p class="small">A Personal Message</p><h1>Dear Awa,</h1><p id="letterText"></p><button id="replay" hidden onclick="location.reload()">Ulangi Kejutan ↻</button></section>
+</main>
+<script>
+const colors=['#ff80b5','#b18aff','#ffd166','#81e6d9','#ffffff','#ffac79'];
+const rand=()=>colors[Math.floor(Math.random()*colors.length)];
+const song=document.getElementById('song'), music=document.getElementById('music');
+function play(){song.play().then(()=>music.textContent='♫ Pause').catch(()=>music.textContent='♫ Music')}
+function toggleMusic(){if(song.paused)play();else{song.pause();music.textContent='♫ Music'}}
+function go(id){document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==id);window.scrollTo(0,0)}
+function start(){play();go('gift');burst(innerWidth/2,innerHeight*.3)}
+function particle(x,y){let p=document.createElement('i');p.className='particle';p.style.cssText=`left:${x}px;top:${y}px;width:8px;height:12px;background:${rand()}`;document.body.append(p);return p}
+function burst(x,y){for(let i=0;i<40;i++){let p=particle(x,y),a=i*Math.PI*2/40,d=65+Math.random()*100;p.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px) rotate(240deg)`,opacity:0}],{duration:1000,easing:'ease-out'}).onfinish=()=>p.remove()}}
+function confetti(){for(let i=0;i<100;i++){let p=particle(Math.random()*innerWidth,-20);p.animate([{transform:'translateY(0)'},{transform:`translateY(${innerHeight+40}px) rotate(650deg)`}],{duration:2200+Math.random()*1700,delay:Math.random()*500,fill:'both'}).onfinish=()=>p.remove()}}
+function openGift(){burst(innerWidth/2,innerHeight/2);go('wish')}
+function celebrate(){go('party');confetti();burst(innerWidth*.2,innerHeight*.22);setTimeout(()=>burst(innerWidth*.8,innerHeight*.25),450);setTimeout(()=>burst(innerWidth*.5,innerHeight*.15),850)}
+let index=0;
+function slide(delta){index=(index+delta+7)%7;document.getElementById('pic').src=`foto/awa-${index+1}.jpg`;document.getElementById('count').textContent=`${index+1} / 7`;document.getElementById('frame').animate([{opacity:.4},{opacity:1}],{duration:350})}
+const message=`Happy birthday, Awaaa! 🥳🎂
+
+Lu masih inget nggak awal kita kenalan? Gw yang nggak sengaja masuk grup, terus malah kenalan sama lu. Awalnya cuma ngobrol biasa, lama-lama sampai tahu nama, umur, rumah, dan akhirnya punya banyak bahan buat saling ledek wkwk.
+
+Gw masih inget lu pernah ngingetin gw, “4 bulan kenal, bukan 4 hari San...” 😭 Iya, iya, gw inget.
+
+Kita juga pernah sampai jadi asing. Makanya, pas sekarang bisa ngobrol lagi, gw seneng. Apalagi kalau udah mulai debat nggak jelas, terus ujung-ujungnya saling nyalahin. Salah siapa coba? Wkwk.
+
+Di ulang tahun lu kali ini, gw doain semoga lu selalu sehat, dimudahkan urusannya, dan makin banyak hal yang lu tunggu-tunggu akhirnya kesampaian. Semoga di sekolah maupun di rumah, lu punya banyak hari yang bikin lu pulang dengan cerita seru.
+
+Makasih ya, Wa, udah mau temenan sama gw. Gw bikin ini biar di hari ulang tahun lu ada kejutan kecil yang bisa lu buka sendiri.
+
+Selamat ulang tahun, Wa! Nikmatin hari lu, makan yang enak, dan jangan lupa bikin satu harapan sebelum tiup lilin. ✨
+
+— San`;
+function openLetter(){go('letter');confetti();let el=document.getElementById('letterText'),chars=Array.from(message),i=0;function type(){if(i<chars.length){el.textContent+=chars[i++];setTimeout(type,16)}else document.getElementById('replay').hidden=false}type()}
+let sky=document.getElementById('sky');
+['🎀','♡','☁','✿'].forEach((v,i)=>{let d=document.createElement('span');d.className='kawaii';d.textContent=v;d.style.cssText=`left:${i%2?90:3}%;top:${22+i*17}%;color:#c77fa4;animation-delay:${i*.4}s`;sky.append(d)});
+for(let i=0;i<28;i++){let s=document.createElement('span');s.className='star';s.textContent='✦';s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;color:${rand()};animation-delay:${Math.random()*2}s`;sky.append(s)}
+for(let i=0;i<8;i++){let b=document.createElement('span');b.className='balloon';b.textContent='🎈';b.style.cssText=`left:${i*13}%;font-size:${28+Math.random()*24}px;animation-delay:${-Math.random()*10}s`;sky.append(b)}
+</script></body></html>
